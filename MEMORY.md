@@ -1,0 +1,37 @@
+# MEMORY.md
+
+## Reglas de esta memoria
+
+- Máximo 50 líneas en total, contando estas reglas.
+- Se actualiza al final de cada sesión.
+- Antes de agregar, si se pasaría de 50 líneas, borrá lo que ya no sirve:
+  pendientes resueltos, estados viejos, decisiones que ya están en la
+  constitución o en una spec.
+- No copies lo que ya está en la constitución, las specs o el plan: anotá
+  solo dónde está.
+- Si algo de acá contradice una spec o la constitución, manda la spec o la
+  constitución. Corregí la memoria.
+
+## Estado actual
+
+- Hecho: visión del producto (`docs/vision.md`).
+- En curso: constitución con Spec Kit.
+- Siguiente: primera spec.
+
+## Decisiones (con su porqué)
+
+- Stock por material en un depósito común: lo que importa es cuánto hay,
+  no de qué factura salió.
+- Costo de las obras con el último precio de compra: es lo que costaría
+  reponerlo hoy.
+- React Native con Expo: el usuario se maneja mejor con una app que con una web.
+- Express aparte: aprender backend para ser Full Stack.
+- Render gratis + "Conectando...": un solo usuario, no hace falta más infraestructura.
+
+## Aprendizajes (errores que no hay que repetir)
+
+- (vacío)
+
+## Pendientes y preguntas abiertas
+
+- ¿Cambia el costo de una obra cerrada si después entra un precio nuevo?
