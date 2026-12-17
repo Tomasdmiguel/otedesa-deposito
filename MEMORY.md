@@ -14,8 +14,7 @@
 
 ## Estado actual
 
-- Hecho: visión del producto (`docs/vision.md`).
-- En curso: constitución con Spec Kit.
+- Hecho: visión (`docs/vision.md`) y constitución v2.0.0.
 - Siguiente: primera spec.
 
 ## Decisiones (con su porqué)
@@ -35,3 +34,8 @@
 ## Pendientes y preguntas abiertas
 
 - ¿Cambia el costo de una obra cerrada si después entra un precio nuevo?
+- Spec de retiros: fijar el máximo de toques (salió de la constitución porque con
+  la confirmación no daba en 3).
+- Cantidades enteras (bolsas, unidades). Cada presentación es un material con su
+  propio stock (cemento 25 kg ≠ cemento 50 kg): va en la spec de materiales/ingresos.
+- Backups: ¿cifrados como artifact o guardados en otro lado gratis?
