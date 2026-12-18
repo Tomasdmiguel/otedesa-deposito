@@ -15,7 +15,16 @@
 ## Estado actual
 
 - Hecho: visión (`docs/vision.md`) y constitución v2.0.0.
-- Siguiente: primera spec.
+- 001-auth: spec, plan y `tasks.md` (58 tareas). `/speckit-analyze` corrido y corregido
+  (sin críticos).
+- Siguiente: implementar con `/speckit-implement`, una tarea por vez.
+
+## Decisiones de 001-auth
+
+- Lo que hoy usa solo `auth` vive en `auth`; pasa a `shared/` cuando lo use otra feature
+  (lectura estricta del principio VII). La infraestructura de la API (db, errores, validar) sí
+  va en `shared/`: la usan `app.ts` y `server.ts`.
+- Textos exactos de errores: en el contrato (`specs/001-auth/contracts/auth-api.md`), no en la spec.
 
 ## Decisiones (con su porqué)
 
